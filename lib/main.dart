@@ -664,7 +664,7 @@ class _HomePageState extends State<HomePage> {
                   onSubmitted: (_) => applyBackendFilter(), // Enter dabane par backend API call
                   textInputAction: TextInputAction.search,
                   decoration: InputDecoration(
-                    hintText: 'Search API products...',
+                    hintText: 'Search products...',
                     prefixIcon: const Icon(Icons.search, size: 20),
                     suffixIcon: IconButton(
                       icon: const Icon(Icons.arrow_forward, size: 18, color: Color(0xFF00796B)),
